@@ -1,1 +1,1 @@
-{"name":"sri-sai-kiran-envelope-makers","version":"2.0.0","private":true,"scripts":{"build":"next build"},"dependencies":{"@tailwindcss/postcss":"^4.1.14","lucide-react":"^0.468.0","next":"^15.5.7","react":"^19.1.0","react-dom":"^19.1.0","tailwindcss":"^4.1.14"}}
+{"name":"sri-sai-kiran-envelope-makers","version":"3.0.0","private":true,"scripts":{"dev":"next dev","build":"next build","start":"npx serve out -l 3000"},"dependencies":{"@tailwindcss/postcss":"^4.1.14","lucide-react":"^0.468.0","next":"^15.5.7","react":"^19.1.0","react-dom":"^19.1.0","tailwindcss":"^4.1.14"}}
