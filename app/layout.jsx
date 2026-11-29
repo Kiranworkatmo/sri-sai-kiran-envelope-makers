@@ -1,11 +1,4 @@
 import './globals.css';
-
-export const metadata = {
-  title: 'Sri Sai Kiran Envelope Makers | Paper goods made with care',
-  description: 'Made-to-order paper envelopes for Indian businesses, weddings, institutions and everyday correspondence. Thoughtful sizes, dependable finishing and practical dispatch from Hyderabad.',
-  keywords: ['envelope manufacturers Hyderabad', 'wedding invitation envelopes India', 'custom printed envelopes', 'business envelopes Telangana'],
-};
-
-export default function RootLayout({ children }) {
-  return <html lang="en-IN"><body>{children}</body></html>;
-}
+import { SiteHeader, SiteFooter } from './components/SiteChrome';
+export const metadata = { title: { default: 'Sri Sai Kiran Envelope Makers | Indian Paper & Invitation Envelopes', template: '%s | Sri Sai Kiran Envelope Makers' }, description: 'Made-to-order wedding, business and custom paper envelopes from an Indian manufacturer. Paper, print and finishing for invitations, offices and celebrations.', keywords: ['wedding envelopes India','marriage card envelopes','custom printed envelopes','business envelopes Hyderabad'], openGraph: { title: 'Sri Sai Kiran Envelope Makers', description: 'Paper, print and finishing for Indian invitations and everyday correspondence.' } };
+export default function RootLayout({ children }) { return <html lang="en-IN"><body><SiteHeader />{children}<SiteFooter /></body></html>; }
